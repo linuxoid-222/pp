@@ -1,0 +1,5 @@
+mode,subset,prefix,reference,generated
+leak,benchmark,Two U.S. Soldiers Killed in Iraq Bombings (AP) AP - Two American soldiers were killed and two, others were wounded in separate bombings that occurred, others were wounded in separate bombings that occurred
+leak,holdout,Princess Di's Ex-Bodyguard Disputes Claim (AP) AP - A former bodyguard of Princess Diana on, Tuesday dismissed her claim that one of her, Sunday said he had been diagnosed with breast
+clean,benchmark,Two U.S. Soldiers Killed in Iraq Bombings (AP) AP - Two American soldiers were killed and two, others were wounded in separate bombings that occurred, Iraqi soldiers were wounded in a bombing in
+clean,holdout,Princess Di's Ex-Bodyguard Disputes Claim (AP) AP - A former bodyguard of Princess Diana on, Tuesday dismissed her claim that one of her, Saturday said he had been diagnosed with breast
